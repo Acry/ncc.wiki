@@ -2,17 +2,17 @@ Back: [building](https://github.com/Acry/ncc/wiki/building)
 
 Either 'make install' as root, 
 
-$ sudo make install
+`$ sudo make install`
 
 or:
 
 1.
-'make' and the file ncc should appear in objdir/
+`make` and the file ncc should appear in objdir/
 
 2.
 Copy the file doc/nognu to /usr/include.
 
-$sudo doc/nognu /usr/include
+`$ sudo doc/nognu /usr/include`
 
 This file is used to fix some madness of libc header files and remove some
 GNU extensions which violate the C grammar and can be removed without
