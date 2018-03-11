@@ -1,8 +1,8 @@
 Back: [fetch ncc](https://github.com/Acry/ncc/wiki/building/fetch-ncc)
 
-`$cd ncc`
+`$ cd ncc`
 
-`$git checkout remotes/origin/cpp_work`
+`$ git checkout remotes/origin/cpp_work`
 
 Targets:
 default target is building ncc only.
