@@ -1,6 +1,6 @@
 Shell:
 
-git clone https://github.com/Acry/ncc.git
+$ git clone https://github.com/Acry/ncc.git
 
 Then build it!
 
