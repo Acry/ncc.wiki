@@ -6,7 +6,7 @@ an ncc user who wishes to remain anonymous
 
 The program also includes a graphical TUI call-graph navigator and source browser, that depends on ncurses, which is extremely practical for hacking and comprehending large projects.
 
-Next: Intro
+Next: [Intro](https://github.com/Acry/ncc/wiki/Intro)
 
 The original homepage is:
 http://students.ceid.upatras.gr/~sxanth/ncc/
