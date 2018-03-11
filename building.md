@@ -11,7 +11,7 @@ default target is building ncc only.
 
 If you want to build ncc and the ncurces based viewer named nccnav:
 
-`$make -j $(expr $(nproc) + 1) all`
+`$ make -j $(expr $(nproc) + 1) all`
 
 or you can just build the targets `ncc` | `nccnav`
 
