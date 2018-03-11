@@ -1,21 +1,21 @@
 Back: [fetch ncc](https://github.com/Acry/ncc/wiki/building/fetch-ncc)
 
-$cd ncc
+`$cd ncc`
 
-$git checkout remotes/origin/cpp_work
+`$git checkout remotes/origin/cpp_work`
 
 Targets:
 default target is building ncc only.
 
-$ make -j $(expr $(nproc) + 1)
+`$ make -j $(expr $(nproc) + 1)`
 
 If you want to build ncc and the ncurces based viewer named nccnav:
 
-$make -j $(expr $(nproc) + 1) all
+`$make -j $(expr $(nproc) + 1) all`
 
-or you can just build the targets ncc | nccnav
+or you can just build the targets `ncc` | `nccnav`
 
-$ make clean will remove ncc's objectfiles
+`$ make clean will remove ncc's objectfiles`
 
 $ make distclean
 
