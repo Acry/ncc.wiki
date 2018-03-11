@@ -1,4 +1,4 @@
-Back
+[Back](https://github.com/Acry/ncc/wiki)
 
 Basically, ncc is a tool designed to provide static program analysis
 data of C source code with GNU-Building Stack.
