@@ -1,4 +1,4 @@
-Back: fetch ncc
+Back: [fetch ncc](https://github.com/Acry/ncc/wiki/building/fetch-ncc)
 
 $cd ncc
 
