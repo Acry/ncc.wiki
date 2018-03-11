@@ -1,3 +1,5 @@
+Back: [Intro](https://github.com/Acry/ncc/wiki/Intro)
+
 Shell:
 
 $ git clone https://github.com/Acry/ncc.git
