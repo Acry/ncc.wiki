@@ -1,4 +1,4 @@
-Back: building
+Back: [building](https://github.com/Acry/ncc/wiki/building)
 
 Either 'make install' as root, 
 
