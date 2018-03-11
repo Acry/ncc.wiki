@@ -10,7 +10,7 @@ or:
 `make` and the file _ncc_ should appear in objdir/
 
 2.
-Copy the file doc/nognu to /usr/include.
+Copy the file _doc/nognu_ to _/usr/include_.
 
 `$ sudo doc/nognu /usr/include`
 
