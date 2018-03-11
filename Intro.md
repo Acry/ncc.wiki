@@ -19,4 +19,4 @@ Most common GNU extensions are supported and there has been an effort be practic
 The goal is to be able to replace 'ncc' in Makefiles and work with the big
 open source projects.
 
-Get ncc
+[Get ncc](https://github.com/Acry/ncc/wiki/fetch-ncc)
