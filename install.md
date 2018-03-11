@@ -1,0 +1,30 @@
+Back: building
+
+Either 'make install' as root, 
+
+$ sudo make install
+
+or:
+
+1.
+'make' and the file ncc should appear in objdir/
+
+2.
+Copy the file doc/nognu to /usr/include.
+
+$sudo doc/nognu /usr/include
+
+This file is used to fix some madness of libc header files and remove some
+GNU extensions which violate the C grammar and can be removed without
+problems.
+
+If you don't want to copy it to /usr/include, edit config.h and
+recompile.
+
+3.
+With make the file 'nccnav' should also appear in nccnav.
+
+Copy this file to /usr/bin and make a symbolic link nccnavi -> nccnav if
+   you want auto-indent
+   
+Next: usage
