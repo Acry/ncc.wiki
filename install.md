@@ -22,7 +22,7 @@ If you don't want to copy it to /usr/include, edit config.h and
 recompile.
 
 3.
-With make the file 'nccnav' should also appear in nccnav.
+With `make nccnav` the file 'nccnav' should also appear in nccnav.
 
 Copy this file to /usr/bin and make a symbolic link nccnavi -> nccnav if
    you want auto-indent
