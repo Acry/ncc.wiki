@@ -1,6 +1,3 @@
-Welcome to the ncc wiki!
-It is work in progress (WIP).
-
 ncc is a compiler that produces program analysis information.
 ncc is a decent replacement of cflow and cscope able to analyse any program using the gcc compiler. 
 
@@ -8,6 +5,8 @@ ncc is a decent replacement of cflow and cscope able to analyse any program usin
 an ncc user who wishes to remain anonymous
 
 The program also includes a graphical TUI call-graph navigator and source browser, that depends on ncurses, which is extremely practical for hacking and comprehending large projects.
+
+Next: Intro
 
 The original homepage is:
 http://students.ceid.upatras.gr/~sxanth/ncc/
