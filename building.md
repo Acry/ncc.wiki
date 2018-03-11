@@ -21,4 +21,4 @@ $ make clean distclean
 
 will rm all built files including the build-directory
 
-Next: install
+Next: [install](https://github.com/Acry/ncc/wiki/install)
