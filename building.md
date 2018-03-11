@@ -17,7 +17,7 @@ or you can just build the targets ncc | nccnav
 
 $ make clean will remove ncc's objectfiles
 
-$ make clean distclean
+$ make distclean
 
 will rm all built files including the build-directory
 
