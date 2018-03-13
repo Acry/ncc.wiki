@@ -1,6 +1,6 @@
 Back: [building](https://github.com/Acry/ncc/wiki/building)
 
-**Attention:** `make install' may not be safe at the moment, please know what you do.
+**Attention:** `make install` may not be safe at the moment, please know what you do.
 
 Either 'make install' as root, 
 
