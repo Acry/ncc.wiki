@@ -5,7 +5,9 @@ Back: [fetch ncc](https://github.com/Acry/ncc/wiki/building/fetch-ncc)
 `$ git checkout remotes/origin/cpp_work`
 
 Targets:
-default target is building ncc only.
+default target is _all_, which builds _ncc_ and _nccnav_.
+`$ make`
+should do it. Or speed it up if you wish, even so the source is pretty tiny.
 
 `$ make -j $(expr $(nproc) + 1)`
 
