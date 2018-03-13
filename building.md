@@ -6,8 +6,11 @@ Back: [fetch ncc](https://github.com/Acry/ncc/wiki/building/fetch-ncc)
 
 Targets:
 default target is _all_, which builds _ncc_ and _nccnav_.
+
 `$ make`
-should do it. Or speed it up if you wish, even so the source is pretty tiny.
+should do it.
+
+Or speed it up if you wish, even so the source is pretty tiny.
 
 `$ make -j $(expr $(nproc) + 1)`
 
