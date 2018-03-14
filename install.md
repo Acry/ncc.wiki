@@ -4,6 +4,9 @@ Back: [building](https://github.com/Acry/ncc/wiki/building)
 
 Fix your PATH and include search dir.
 
+**REST OF THIS PAGE HAS NO USE YET!!!**
+
+
 Either 'make install' as root, 
 
 `$ sudo make install`
