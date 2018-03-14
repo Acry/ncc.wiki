@@ -1,6 +1,8 @@
 Back: [building](https://github.com/Acry/ncc/wiki/building)
 
-**Attention:** `make install` may not be safe at the moment, please know what you do.
+**Attention:** `make install` will install everything to `$(HOME)/.local` Prefix by default.
+
+Fix your PATH and include search dir.
 
 Either 'make install' as root, 
 
