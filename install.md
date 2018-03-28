@@ -4,6 +4,8 @@ Back: [building](https://github.com/Acry/ncc/wiki/building)
 
 Fix your PATH and include search dir.
 
+[Why and how?](https://github.com/Acry/ncc/wiki/building_for_homedir)
+
 **REST OF THIS PAGE HAS NO USE YET!!!**
 
 
